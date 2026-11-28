@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Statistika RME</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_masalah_rme">Masalah</string>
+    <string name="nav_lab_data">Lab Data</string>
+    <string name="nav_evaluasi">Evaluasi</string>
+    <string name="nav_glosarium">Glosarium</string>
+    <string name="modul_badge">MATEMATIKA KELAS VIII • FASE D</string>
+    <string name="modul_title">E-Modul Statistika Berorientasi RME</string>
+    <string name="modul_subtitle">Belajar pemusatan dan penyebaran data dari fenomena nyata di sekitar kita.</string>
+    <string name="btn_mulai_belajar">Pelajari Modul</string>
+    <string name="btn_lanjutkan">Lanjutkan</string>
+    <string name="btn_tandai_tuntas">Tandai Kegiatan Belajar Tuntas</string>
+    <string name="status_tuntas">Tuntas</string>
+    <string name="cd_hero_illustration">Ilustrasi siswa SMP mempelajari diagram statistika dan neraca data</string>
+    <string name="cd_kantin_illustration">Ilustrasi konteks kantin sekolah untuk pemusatan data</string>
+    <string name="cd_perjalanan_illustration">Ilustrasi konteks waktu perjalanan siswa ke sekolah</string>
+    <string name="cd_ekskul_illustration">Ilustrasi konteks kegiatan ekstrakurikuler olahraga sekolah</string>
+    <string name="cd_back">Kembali</string>
+</resources>
